@@ -3,6 +3,8 @@
 ## 📋 Descripción
 Programa en JavaScript que calcula el factorial de un número ingresado por el usuario. Incluye validación del dato de entrada (debe ser un número entero positivo) y muestra el resultado tanto en el DOM como en la consola.
 
+![portada_proyecto]()
+
 ## 🎯 Objetivos
 - Solicitar un número al usuario mediante un input.
 - Validar que el dato ingresado sea un número entero positivo.
@@ -10,6 +12,13 @@ Programa en JavaScript que calcula el factorial de un número ingresado por el u
 - Mostrar el resultado en el DOM y en la consola.
 
 ## 🛠️ Tecnologías usadas
+
+ <p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vscode,git,github" />
+  </a>
+</p>
+
 - **HTML5** – Estructura de la página.
 - **CSS3** – Estilos personalizados.
 - **Bootstrap 5** – Diseño rápido y responsivo.
