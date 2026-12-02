@@ -3,7 +3,7 @@
 ## 📋 Descripción
 Programa en JavaScript que calcula el factorial de un número ingresado por el usuario. Incluye validación del dato de entrada (debe ser un número entero positivo) y muestra el resultado tanto en el DOM como en la consola.
 
-![portada_proyecto]()
+![portada_proyecto](https://github.com/AlexanderOlivieri/logica-programacion-3/blob/main/assets/logica-programacion-3.png)
 
 ## 🎯 Objetivos
 - Solicitar un número al usuario mediante un input.
